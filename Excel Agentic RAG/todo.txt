@@ -1,0 +1,4 @@
+uninstall unwanted/unused libs from requirements.txt take a look
+Send code to llm and the requirements.txt file and then find out what is not being used 
+
+Watch the leftover lecture of Krish Naik - RAG

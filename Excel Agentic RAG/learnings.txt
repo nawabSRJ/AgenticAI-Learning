@@ -1,0 +1,16 @@
+Analysis/Summary of initial problems i faced after getting the final result (as per claude.ai):
+❌ Code mixed with documentation text
+❌ Metadata clutter
+❌ Duplicate results (doc_01618339_48 appears twice)
+❌ Low similarity scores (~0.39)
+❌ No clean extraction of just the code
+
+✅ Solution: Multi-Step Improvement
+1. Better Chunking Strategy
+Your current chunking splits by generic separators. For code documentation, you need semantic chunking (code reformed by claude.ai after this)
+
+Additional Optimizations referred by claude.ai:
+Initially, i went with the 'all-MiniLM-L6-v2' embedding model
+But, as per claude, for code generations i should go with 'sentence-transformers/all-mpnet-base-v2' 
+OR
+for code specific embeddings, i can also use : 'microsoft/codebert-base'
