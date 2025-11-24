@@ -1,0 +1,19 @@
+- Installing & Running Ollama 
+    - open terminal in colab
+    - to install ollama type and enter: curl https://ollama.ai/install.sh | sh
+    - to start ollama server type : ollama serve &
+    - now your ollama is ready, time to pull the model
+    - pull the model of your choice
+
+- Setting up code and files/folders
+    - upload your requirements.txt file
+    - pip install -r requirements.txt
+    - convert the local data folder containing the data for data ingestion into a zip file
+    - upload the data.zip file
+    - In colab run this command to unzip: 
+    !unzip -q /content/data.zip -d /content
+    - you will see a data folder now in the sidebar
+    - you are ready to run the code, copy from the files as per your choice and paste it in the cell
+    - replace the '../data' string to './data' in code 
+    - run the code
+

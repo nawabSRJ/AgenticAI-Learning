@@ -2,13 +2,14 @@ langchain
 langchain-core
 langchain-community
 langchain-text-splitters
+langchain-ollama
+langchain-groq
+langchain_openai
 pypdf
 pymupdf
 sentence-transformers
 faiss-cpu
 chromadb
-langchain-groq
 python-dotenv
 typesense
-langchain_openai
 langgraph
